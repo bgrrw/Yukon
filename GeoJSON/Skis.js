@@ -289237,7 +289237,7 @@ var SkiGPX = {
             {
                 "type": "Feature",
                 "properties": {
-                    "name": "Hidden &amp; Chadden Lake Skiing",
+                    "name": "Chadden Lake Skiing",
                     "type": "Other",
                     "time": "2026-12-13T19:19:20.000Z",
                     "coordTimes": [
